@@ -8,14 +8,14 @@ of the Cargo trilogy, set in the [Eryxian universe](https://github.com/eryxgames
         ╔═══════ C Δ R G Ω ][ ══════╗
         ║     Space Trading Saga    ║
         ╚═══════════════════════════╝
-                Version 2.3.0
+                Version 2.3.1
 ```
 
 ## Status
 
-Being rebuilt (November 2026). The first milestone is the skeleton: Cargo 1.2's game running as
-Cargo 2, split into modules, with CLIo's screen and sound layer alongside, ready to be given its
-own world and story. What works now:
+Released (2.3, December 2026), beside Cargo 3. Cargo 2 began as Cargo 1.2's game split into
+modules, with CLIo's screen and sound layer alongside, and was given its own world and story.
+What is in it:
 
 - a new game, or one started as any captain whose record is in the shared folder; a captain from
   Cargo 1 comes in with their name, ranks and choices;

@@ -2,6 +2,16 @@
 
 Cargo 2, the second part of the Cargo trilogy. Versions follow the game (`game/__init__.py`).
 
+## 2.3.1
+
+- Chapter headings read "Chapter I. Forty Years On": they had a stray colon after the
+  numeral's full stop ("Chapter I.: ..."). The cantina's story screen says "Now: Chapter I.
+  Forty Years On" (it said "Current Chapter I. : ...").
+- A milestone that gives no rewards no longer shows an empty "Rewards:" heading.
+- With Cargo 3 3.0.0, the errand from 2533 (the word for the Kraal vault) can be played from both
+  ends: export a Cargo 3 captain who carries it, start Cargo 2 as that captain, and be at Delta
+  when Conte Ottavine first wakes.
+
 ## 2.3.0
 
 - **One captain, every part.** A game started as a recorded captain keeps the captain's id and
